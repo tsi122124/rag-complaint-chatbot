@@ -1,0 +1,76 @@
+# ============================================================
+# Python
+# ============================================================
+
+# Compiled Python files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ============================================================
+# Virtual Environments
+# ============================================================
+
+# Local virtual environments
+venv/
+env/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# ============================================================
+# Jupyter Notebook
+# ============================================================
+
+# Jupyter auto-generated checkpoints
+.ipynb_checkpoints/
+
+# ============================================================
+# Project Data
+# ============================================================
+
+# Raw datasets are usually large and should not be committed
+data/raw/*.csv
+data/raw/*.parquet
+data/raw/*.xlsx
+
+# Optional: ignore processed outputs if they become large
+# data/processed/*.csv
+
+# ============================================================
+# Vector Database Artifacts
+# ============================================================
+
+# ChromaDB / FAISS indexes can be regenerated
+vector_store/
+
+# ============================================================
+# Logs and Temporary Files
+# ============================================================
+
+*.log
+*.tmp
+*.temp
+
+# ============================================================
+# IDE / Editor Files
+# ============================================================
+
+# VS Code settings
+.vscode/
+
+# PyCharm
+.idea/
+
+# ============================================================
+# Operating System Files
+# ============================================================
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
